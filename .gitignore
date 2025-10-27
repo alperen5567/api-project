@@ -1,0 +1,29 @@
+# 🐍 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🧠 Virtual Environment
+venv/
+.env
+
+# 🧰 Environment / Config
+*.env
+*.ini
+*.cfg
+
+# 💻 IDE / Editor Files
+.vscode/
+.idea/
+*.swp
+
+# 🍎 macOS
+.DS_Store
+
+# 🧪 Test cache
+.pytest_cache/
+coverage/
+
+# 🔧 Local logs
+*.log
